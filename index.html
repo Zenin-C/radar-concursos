@@ -27,7 +27,7 @@ footer{color:var(--mu);font-size:12px;margin-top:14px}
 <div class="f">
 <label>UF <select id="uf"><option value="">Todas</option><option>RJ</option><option>SP</option><option>MG</option><option>BR</option></select></label>
 <label>Aderência <select id="fit"><option value="">Todas</option><option value="provável">Provável</option><option value="verificar">Verificar</option><option value="outros">Outros</option></select></label>
-<label>Área <select id="ar"><option value="">Todas</option><option>Administrativo</option><option>Financeiro</option><option>Contábil</option><option>Policial</option><option>Outras</option></select></label>
+<label>Área <select id="ar"><option value="">Todas</option><option>Administrativo</option><option>Financeiro</option><option>Contábil</option><option>Policial</option><option>Educação</option><option>Saúde</option><option>Diversos</option></select></label>
 <label><input type="checkbox" id="mn" checked> Salário ≥ R$ 5 mil (ou sem dado)</label>
 <input type="search" id="q" placeholder="Buscar">
 </div>
@@ -51,7 +51,7 @@ function ok(r){var q=$("q").value.toLowerCase();
 function render(){var th=$("th"),tb=$("tb");th.textContent="";tb.textContent="";
  var h=["Notícia","Fonte","UF","Área","Nível","Salário","Vagas",tab==1?"Inscrições até":"Situação","Disc./Red.","Aderência","Publicado"],hr=document.createElement("tr");
  h.forEach(function(x){var c=document.createElement("th");c.textContent=x;hr.appendChild(c)});th.appendChild(hr);
- var t=today(),rows=D.filter(function(r){return tab==1?(r.status=="aberto"&&(!r.insc_ate||r.insc_ate>=t)):r.status!="aberto"}).filter(ok);
+ var t=today(),rows=D.filter(function(r){return tab==1?(r.status=="aberto"&&(!r.insc_ate||r.insc_ate>=t)):(r.status=="previsto"||r.status=="noticia")}).filter(ok);
  if(tab==1)rows.sort(function(a,b){return(a.insc_ate||"9")<(b.insc_ate||"9")?-1:1});
  rows.forEach(function(r){var tr=document.createElement("tr");link(tr,r);td(tr,r.source);td(tr,r.uf);td(tr,r.area);td(tr,r.nivel);td(tr,brl(r.salario));td(tr,r.vagas||"—");
   td(tr,tab==1?dm(r.insc_ate):(r.status=="previsto"?"Previsto":"Notícia"),tab==1&&r.insc_ate&&r.insc_ate<=new Date(Date.now()+3*864e5).toISOString().slice(0,10)?"u":"");
