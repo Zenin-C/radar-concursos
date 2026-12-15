@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Radar de Concursos · RJ · SP · MG</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f7f7f5;--card:#fff;--tx:#1d1d1b;--mu:#6b6b66;--bd:#e2e2dc;--ac:#0b6b5c;--wa:#b4560a;--rd:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#151514;--card:#1f1f1d;--tx:#ececE8;--mu:#a3a39c;--bd:#33332f;--ac:#4fc3ad;--wa:#f0a35e;--rd:#ff8a80}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:20px 16px 48px}h1{font-size:22px;margin:0}.sub{color:var(--mu);font-size:13px;margin:2px 0 14px}
+.cnu{background:var(--card);border:1px solid var(--bd);border-left:4px solid var(--wa);border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:13px}.cnu a{color:var(--ac)}
+.tabs{display:flex;gap:6px;margin-bottom:10px}.tabs button{padding:8px 14px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:8px;cursor:pointer;font:inherit}.tabs button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.f{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px;font-size:13px}.f select,.f input[type=search]{padding:6px 8px;border:1px solid var(--bd);border-radius:6px;background:var(--card);color:var(--tx);font:inherit}
+.w{overflow-x:auto;background:var(--card);border:1px solid var(--bd);border-radius:10px}table{border-collapse:collapse;width:100%;min-width:900px;font-size:13px}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--bd);vertical-align:top}th{color:var(--mu);font-size:12px;white-space:nowrap}tr:last-child td{border-bottom:0}a{color:var(--ac)}
+.t{display:inline-block;padding:1px 7px;border-radius:99px;font-size:11px;border:1px solid var(--bd)}.p{color:var(--ac);border-color:var(--ac)}.v{color:var(--wa);border-color:var(--wa)}.u{color:var(--rd);font-weight:600}.n{color:var(--mu)}
+footer{color:var(--mu);font-size:12px;margin-top:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>📡 Radar de Concursos</h1>
+<p class="sub" id="sub">Carregando…</p>
+<div class="cnu" id="cnu"></div>
+<div class="tabs"><button id="b1" class="on">Editais abertos</button><button id="b2">Previstos e notícias</button></div>
+<div class="f">
+<label>UF <select id="uf"><option value="">Todas</option><option>RJ</option><option>SP</option><option>MG</option><option>BR</option></select></label>
+<label>Aderência <select id="fit"><option value="">Todas</option><option value="provável">Provável</option><option value="verificar">Verificar</option><option value="outros">Outros</option></select></label>
+<label>Área <select id="ar"><option value="">Todas</option><option>Administrativo</option><option>Financeiro</option><option>Contábil</option><option>Policial</option><option>Outras</option></select></label>
+<label><input type="checkbox" id="mn" checked> Salário ≥ R$ 5 mil (ou sem dado)</label>
+<input type="search" id="q" placeholder="Buscar">
+</div>
+<div class="w"><table><thead id="th"></thead><tbody id="tb"></tbody></table></div>
+<footer>Dados extraídos automaticamente de manchetes e resumos de notícias (Google Notícias). Campos vazios (“—”) não aparecem na manchete e precisam ser confirmados no edital oficial. Candidatos por vaga só existem após o fim das inscrições.</footer>
+</main>
+<script>
+var D=[],tab=1,$=function(i){return document.getElementById(i)};
+function brl(s){return s==null?"—":"R$ "+s.toLocaleString("pt-BR",{maximumFractionDigits:0})}
+function dm(s){return s?s.slice(0,10).split("-").reverse().join("/"):"—"}
+function today(){return new Date().toISOString().slice(0,10)}
+function td(tr,t,c){var e=document.createElement("td");if(c)e.className=c;e.textContent=t;tr.appendChild(e);return e}
+function link(tr,r){var e=document.createElement("td"),a=document.createElement("a");a.textContent=r.title;if(/^https:\/\//.test(r.link)){a.href=r.link;a.target="_blank";a.rel="noopener"}e.appendChild(a);tr.appendChild(e)}
+function tag(tr,f){var e=document.createElement("td"),s=document.createElement("span");s.className="t "+(f=="provável"?"p":f=="verificar"?"v":"n");s.textContent=f;e.appendChild(s);tr.appendChild(e)}
+function ok(r){var q=$("q").value.toLowerCase();
+ if($("uf").value&&r.uf.split("/").indexOf($("uf").value)<0)return false;
+ if($("fit").value&&r.fit!=$("fit").value)return false;
+ if($("ar").value&&r.area!=$("ar").value)return false;
+ if($("mn").checked&&r.salario!=null&&r.salario<5000)return false;
+ return !q||(r.title+" "+r.source).toLowerCase().indexOf(q)>-1}
+function render(){var th=$("th"),tb=$("tb");th.textContent="";tb.textContent="";
+ var h=["Notícia","Fonte","UF","Área","Nível","Salário","Vagas",tab==1?"Inscrições até":"Situação","Disc./Red.","Aderência","Publicado"],hr=document.createElement("tr");
+ h.forEach(function(x){var c=document.createElement("th");c.textContent=x;hr.appendChild(c)});th.appendChild(hr);
+ var t=today(),rows=D.filter(function(r){return tab==1?(r.status=="aberto"&&(!r.insc_ate||r.insc_ate>=t)):r.status!="aberto"}).filter(ok);
+ if(tab==1)rows.sort(function(a,b){return(a.insc_ate||"9")<(b.insc_ate||"9")?-1:1});
+ rows.forEach(function(r){var tr=document.createElement("tr");link(tr,r);td(tr,r.source);td(tr,r.uf);td(tr,r.area);td(tr,r.nivel);td(tr,brl(r.salario));td(tr,r.vagas||"—");
+  td(tr,tab==1?dm(r.insc_ate):(r.status=="previsto"?"Previsto":"Notícia"),tab==1&&r.insc_ate&&r.insc_ate<=new Date(Date.now()+3*864e5).toISOString().slice(0,10)?"u":"");
+  td(tr,(r.discursiva?"Disc. ":"")+(r.redacao?"Red.":"")||"—");tag(tr,r.fit);td(tr,dm(r.published));tb.appendChild(tr)});
+ if(!rows.length){var tr=document.createElement("tr"),c=td(tr,"Nada com esses filtros.","n");c.colSpan=h.length;tb.appendChild(tr)}}
+function cnu(){var e=$("cnu");e.textContent="CNU: ";var l=D.filter(function(r){return r.cnu}).slice(0,3);
+ if(!l.length){e.textContent+="nenhuma notícia recente encontrada.";return}
+ l.forEach(function(r,i){var a=document.createElement("a");a.textContent=r.title;if(/^https:\/\//.test(r.link)){a.href=r.link;a.target="_blank";a.rel="noopener"}if(i)e.appendChild(document.createTextNode(" · "));e.appendChild(a)})}
+fetch("data/concursos.json?"+Date.now()).then(function(r){return r.json()}).then(function(j){D=j.items;
+ $("sub").textContent="RJ · SP · MG · federais · atualizado em "+new Date(j.updated).toLocaleString("pt-BR")+" · "+D.length+" itens";cnu();render()})
+ .catch(function(){$("sub").textContent="Os dados ainda não foram gerados. Rode o workflow na aba Actions do repositório."});
+function sw(n){tab=n;$("b1").className=n==1?"on":"";$("b2").className=n==2?"on":"";render()}
+$("b1").onclick=function(){sw(1)};$("b2").onclick=function(){sw(2)};
+["uf","fit","ar","mn","q"].forEach(function(i){$(i).oninput=render;$(i).onchange=render});
+</script>
+</body>
+</html>
