@@ -1,7 +1,206 @@
 {
  "version": 2,
- "updated": "2026-12-20T15:08:13.068925+00:00",
+ "updated": "2026-12-21T18:44:16.174294+00:00",
  "items": [
+  {
+   "id": "74748f757c93",
+   "title": "Receita Federal abre inscrições para concurso com salários de até R$ 22,9 mil",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNS1VWSVhJMFFNbGhWbEFubXRRN1dROHhQMjVLU3Z3NVRtaGJvLUxfeVAyU2hNemhuaXJXOE9NdnRSU25rb3RGckI4dFk0YVozWXZWdGFCVkRtcElJUnNXQ29sQjIzUkVQdk02OUZ5M3R5bHp4aXd5akFuakF6UXdQc1pNb2RuSHhCT05ybVFGQXhSV2gtdzVmWkVaYzB0TXJUR1A1QUZXWDhvalhQTDZ3N0w0TjJSdHhpejBGSmYwVmFXSWZ6MFExNkpTZ213OEhLbzNuR3dTTlZoU0VnZEppalRpUlhQalBwWnJDZ0t3?oc=5",
+   "source": "Correio Braziliense",
+   "published": "2026-12-21T15:56:00+00:00",
+   "uf": "BR",
+   "area": "Financeiro",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": "146",
+   "salario": 22900.0,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "provável",
+   "dups": 8
+  },
+  {
+   "id": "e45798fbc34a",
+   "title": "Concurso Prefeitura de Vera Cruz-SP 26/27 lança edital com 3 vagas",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTTVBZnNmblRXNHZmR05ONWFjTWZ4cHV1aHhjcXlzcXRjYUliUUR0bTlWMTRibnVkZ3I1bjFJcEE2Y3ZKZVpBUzlKUXhpaFJYTlNvaDlmejA1WmxXRDRRUjFzU1JENF9yRjlXd3pHZjhHZmtDXzVGQ3pNUFZWQ18wdG8ybVhUS3owd24tTEhVbzJkTVhKbFM0ekEzVUQ0dk5XYnFPaWdQdHJHV3VlTzQwNzlxcw?oc=5",
+   "source": "Ache Concursos",
+   "published": "2026-12-21T13:02:41+00:00",
+   "uf": "SP",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "noticia",
+   "vagas": "3",
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar"
+  },
+  {
+   "id": "7d8aa99a34da",
+   "title": "Concurso SEFAZ SP: provas aplicadas; veja os próximos passos",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5cndQUkJwYzYwdjF3WUItNEkyUnpRVDN4eV83SWFKRlljSVNPNnhTeFpXaDlHWS1aSjdPMmstbG41amQ1amc0blJheUZhYXRwalN1TGY2a0JKM2hPYlpZcjQxU24?oc=5",
+   "source": "Magistrar",
+   "published": "2026-12-21T12:12:43+00:00",
+   "uf": "SP",
+   "area": "Financeiro",
+   "nivel": "n/d",
+   "status": "noticia",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "provável"
+  },
+  {
+   "id": "31adcdbf938b",
+   "title": "Concurso Prefeitura de Franca-SP 2027: Saem 4 editais para 51 cargos",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYzg2RFFiSVpEZko4OFQ1bEFPRXZHNWhVS2R3cjZwZ2JrRVhwSUxjZWlmcHc5UWtrYWEyMTh5TnRtTjZTVU5nY2NnWTBBam1aVmswbUtrcUNLcmVfaWVPTmk1clp0bl9Yc3FuQnhxZnBUanNMNExmLWI4OTVua09PU2dFWVJjWDRjVjJtdm1JWXc0Nk95N05jckczV0JuMXUtUFFsTVBPQUdVWHZySllvLTNIZnhtZUZ1M3VCcTB5eUl6ands?oc=5",
+   "source": "Ache Concursos",
+   "published": "2026-12-21T10:28:08+00:00",
+   "uf": "SP",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "noticia",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar"
+  },
+  {
+   "id": "2ced3e04408a",
+   "title": "Concurso Prefeitura de São Gotardo-MG: inscrições gratuitas encerram hoje para 12 cargos da Educação",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLXNXNDhJUml6ZjZjclFnX2dQVVk4eUNINGw3QzdIZmdQajVpenBZY2lsY2hrWlpJN0dwUGxQTDZ4YjhjQjJJS2RxOFpQdmktNDZ2eWYyc3l5Y3RTUkVaWVpVSGpXZFp5d0JNdEdRY0p4R1psWExqYThJa05rVGpTQzI3cm03QUxkUXU4Z29Pam1MbWJ2MWs5RlRyWnF4ckQyN3MwTmVqN24xRXAtc3EzMUE3b2xGQkpSRU95Z3N3Y0xMRXhGbGc?oc=5",
+   "source": "Imprensa 24h",
+   "published": "2026-12-21T09:24:56+00:00",
+   "uf": "MG",
+   "area": "Educação",
+   "nivel": "n/d",
+   "status": "encerrado",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar"
+  },
+  {
+   "id": "21c89eec2e61",
+   "title": "Concurso Prefeitura de Rochedo de Minas-MG abre inscrições hoje, só até 23 de dezembro, para auxiliar de educação",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQmRmLXhBT1JZR0RuV2hfdlg3YmpzRDY2U2YtTTlyNXFjeDRQcnIxbWRaSVNGMmR2STRKU1V0V09UOGtONDdzZjh4WGpsblRidV9PUkMxSGZFUXdNTzl6aHpqWUJBQnlJT0JUMnQ0OEp4dmI0dWxmWm9qSkZEbVFBemswQ3p1b2Jtc3JzQzgycjVqbmhUOWVSSGUzQTYxaUlXaEFUbDI3MS1LLUVNNFBKUDNITGlhVnItcE5CM205Z3JZX1E5bnNpTTlMRTdBbE8xamx2aWxB?oc=5",
+   "source": "Imprensa 24h",
+   "published": "2026-12-21T09:08:31+00:00",
+   "uf": "MG",
+   "area": "Educação",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": "2026-12-23",
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar"
+  },
+  {
+   "id": "0c90c1c251ad",
+   "title": "Concurso Prefeitura de Itaúna-MG abre inscrições hoje para cadastro reserva em 9 cargos, com salário de até R$ 3.465,85",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc3lzY1ZJQzhvMjlZVlJOUWVrMFJKaTY5N3BaRHR1aUM1NVoyY2NCaG1WZEtqbGI1R2V3b0VwVmRXTFdTRXlLMERqdnNFZXRZcUxhYVB3X1UtMEEycUV5Vmw0ak11UTVsVWx5LS1wdUp0LVlRR1hwNEd6QnV4SE1pSlFpWTdVcTZHMFFEcWFGNlhuRnMtV2l5U2dfdTRuZDNxc3FqQktFbm5WQQ?oc=5",
+   "source": "Imprensa 24h",
+   "published": "2026-12-21T08:35:12+00:00",
+   "uf": "MG",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": null,
+   "salario": 3465.85,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar"
+  },
+  {
+   "id": "1e269adf4ea3",
+   "title": "Concurso Receita Federal: inscrições abertas até 5 de fevereiro",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Qd1dQT1VRdDZzWWNYUnRpSHIxYnNHNWk3QWNLZC1udTBiM0Z3V2lyNW16eW9qcGMtUjFlYThpckNfanF5NHVFSTc2NFE0Q3BpS2hlTVpZQUR5b3JJUGhCcmUtclBGUzFzQUJLQjdmM0FPT2vSAXhBVV95cUxOTWUyelVuN084MHE3M0FIZERudW1SRFJheU9LQjdORkpXQmcwdmQyQlhGeklxRlhOS2MyaDJ4Y3kzMXBQZHc0c1lqakNScW00ZS1JRHE2UHhuRzUwa2ZXeVlhREFvaU12RXNUbE9SVDlHeFVwSVE2SWw?oc=5",
+   "source": "Estratégia Concursos",
+   "published": "2026-12-21T08:29:00+00:00",
+   "uf": "BR",
+   "area": "Financeiro",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": "2027-02-05",
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "provável"
+  },
+  {
+   "id": "ef8376b1b8d1",
+   "title": "FCC divulga gabarito SEFAZ-SP e convoca para títulos",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNajFtOWc4MTFiWXNkM3pKZUJCWnVnLWJHRlZLLW50Vk1WRmtJYThpaDVUZ0k5RzdYTTJUUHhOdllOWkkxdHk0QXllemJZVkNXSkVpOHZQYVRRTFBJU0QzSTctam4tU0liVlRCVkpocklKR1dfZ1Y4SFU5U2M1RGkzVjRVSUREb2tBYXdTdlFwMzd5Y3FPRHQ5SDZoSTlDdjVVQ3c?oc=5",
+   "source": "Ache Concursos",
+   "published": "2026-12-20T21:30:00+00:00",
+   "uf": "SP",
+   "area": "Financeiro",
+   "nivel": "n/d",
+   "status": "encerrado",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "provável"
+  },
+  {
+   "id": "73eb8029f68f",
+   "title": "Concurso Sefaz SP: veja quando saem os gabaritos das provas",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaR2U3cXdrUjkzdElUS0FrcG0tczVyUGpEazJlanZpeHJsMUNZWjdwWDJYWkZqaHI4YVptWWQ2S0E5ckZJTWhYWmhxZ2FqZU94SzB2ZFlzTkJmT0wyTnkwdzJJOVY2OVVYdW00dy15SHBpOFE5NUhqNHVSNTM?oc=5",
+   "source": "Qconcursos Folha Dirigida",
+   "published": "2026-12-20T20:45:00+00:00",
+   "uf": "SP",
+   "area": "Financeiro",
+   "nivel": "n/d",
+   "status": "encerrado",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "provável"
+  },
+  {
+   "id": "51d1c9f63e12",
+   "title": "Prefeitura de Paraguaçu - MG abre concurso público com salários de até R$ 20.128,27",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNTZkaERFMTVVbUViSTJrSGZzcEUtaU1EbHgwQlhYS3hQVjdacGlNNC1Eb2lWZm1ucmNEdjc1aXpLRy1xd19GcjR3Y05qSnBaLU40dDB4ODYzdVNNOXVCUnY0TjUtbVBqeDZaWmE1VUhuMDNkTURnZDVYUVNXVjRidkNUN2x3VlIzX3A1Zk9SS21EUFM4aEN0cmx1R3pibVpyY25XbkNEelVObWlwSUp3NS1KekRyZw?oc=5",
+   "source": "PCI Concursos",
+   "published": "2026-12-20T17:19:54+00:00",
+   "uf": "MG",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": null,
+   "salario": 20128.27,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar"
+  },
   {
    "id": "59238c45e58e",
    "title": "Concurso Prefeitura de Taiobeiras-MG: inscrições para cadastro reserva da Educação terminam hoje, 20 de dezembro, às 23h59",
@@ -73,26 +272,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "provável",
-   "dups": 2
-  },
-  {
-   "id": "46c36cb7e97e",
-   "title": "Receita Federal publica edital de concurso com 146 vagas e salário de até R$ 22 mil",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN3dvb0hUdU5pNzc3b2dweTRVUVJzNUhyQ0VQc0c4YnhiamhGem5YYnpYcjJPdEFaZUgwV2ZUMkVQc0dDaWZxQmUxNzdsUFFfUmZDU21DUnd5LW14VTN1QVAya05OT3FmVEtpWmdhT0dzdmJwZTNONkp2TlZPYldFdXVxRlBGU3RhM0Nr?oc=5",
-   "source": "Tribuna Online",
-   "published": "2026-12-19T20:31:42+00:00",
-   "uf": "BR",
-   "area": "Financeiro",
-   "nivel": "n/d",
-   "status": "noticia",
-   "vagas": "146",
-   "salario": 22000.0,
-   "insc_ate": null,
-   "discursiva": null,
-   "redacao": null,
-   "cnu": false,
-   "fit": "provável",
-   "dups": 8
+   "dups": 3
   },
   {
    "id": "a2f2d94283a0",
@@ -129,7 +309,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "provável",
-   "dups": 3
+   "dups": 4
   },
   {
    "id": "0b2720d939ff",
@@ -184,7 +364,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "outros",
-   "dups": 2
+   "dups": 3
   },
   {
    "id": "059644897b86",
@@ -334,6 +514,25 @@
    "dups": 2
   },
   {
+   "id": "aa38ba8676af",
+   "title": "Concurso CDHU-SP 2027: Edital sai e abre 100 vagas de até R$ 16,3 mil",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWFCSFUzTS15LWFsdWh2OGQyeVBDV19aTVRGSU03Q0lFdk02eldITGJtQkxGOE1DNTJ2U2hCRXR5REltLVVsWXRaTE5mZzZsbHJjbU1ORHNuYlo1cWh0WjY0ZmRuMWxOMWV5YlJwNHlxWjNIazVDT1c4M2traUpERV9zMDRVSmM2OWM1bXZSWUF4bjFVLVA4dnR4MVc4Tm12WjR1ekkyWEN2YUZi?oc=5",
+   "source": "Ache Concursos",
+   "published": "2026-12-18T17:43:00+00:00",
+   "uf": "SP",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": "100",
+   "salario": 16300.0,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar",
+   "dups": 3
+  },
+  {
    "id": "83b7aa97cc5c",
    "title": "Concursos RJ: 1.859 vagas imediatas e salários até R$ 13.753,96",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTklOOFV6UXBrbGI4dTIxSDdsOW45NnlPLV9Wc2JrZ0FuOU11WUdZR29QaEhOakp0dGl3dktuMnN2Zkx3aW1XV3Y2aGpRT2QwVm04OUl2aEhyX0xXZ2dlc3ZNOHRfQjFmR3NFZUF5RlhMX2ZHSFNobkJOYkZDZVlvamhoNW9iZkFSTHlUZGlhUWdRQTlfWHVR?oc=5",
@@ -352,17 +551,17 @@
    "fit": "verificar"
   },
   {
-   "id": "d649d3e11873",
-   "title": "Edital concurso CDHU SP publicado: 100 vagas; até R$ 16,3 mil",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnJ2b0FGR2VhU242YkRTYWJheHhGT1BXWjJoZGxsbk45UmdnN05vSjVLX01EUVdhTTAwR3hhcUkxYWt0bDh6UTVwTC14Y0FlM29LMzlfeTN6LXpuekZIeklpNmh3eHlxQVlmbnd1MmxuMzRVeXpqN1RpNVowU1psSmJORlQ?oc=5",
-   "source": "Direção Concursos",
-   "published": "2026-12-18T15:49:00+00:00",
-   "uf": "SP",
+   "id": "1f5ad36c4bcf",
+   "title": "Concursos MG - Concursos abertos em Minas Gerais 2026/2027",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wUnhFZk5BeXFLbWRIdXhxSlFZc2Z2UDAzU2N6MkhZNGExMWhlSGJ3NmtxOVZrdUhhQ25OdlJ3Y2lHQWJpdzJCS3Fpb1FyYjFkQ2dPVGdNcmFpZ09wWnJITTV0bGI1Zw?oc=5",
+   "source": "Ache Concursos",
+   "published": "2026-12-18T15:10:00+00:00",
+   "uf": "MG",
    "area": "Diversos",
    "nivel": "n/d",
    "status": "noticia",
-   "vagas": "100",
-   "salario": 16300.0,
+   "vagas": null,
+   "salario": null,
    "insc_ate": null,
    "discursiva": null,
    "redacao": null,
@@ -553,6 +752,24 @@
    "fit": "verificar"
   },
   {
+   "id": "8bc1328678ab",
+   "title": "Concurso Cubatão SP: provas no dia 17 de janeiro",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VSnZxaERtRWJFTGJfU3FZRU1Pc3Fid19ZdHpYUXN1Y3M3M1Y5NHFmRjhsdzRWajhfeW54Q2p4Y3NRWW02OVgycHF2STZkYklua0VlQ3hxWWRPSEtmTDdNTGxiUWN0c3p6cFJadXkwQWwxNm1OZjEw0gF8QVVfeXFMTWplTUs3U3B0UW9qSy1OcG9DYWJkR29IR3RtV18xU1ozMzJJUGxYeS1VT25HUUoxY2szMXZwdWd2SDhhSktHS2NBNFVLVHYzdHljRXpIWDl3bkotcDl0NmlUVjdYZWdQVGVsYjJ1emNzS21rWjNieHluRGNnMw?oc=5",
+   "source": "Estratégia Concursos",
+   "published": "2026-12-18T10:04:00+00:00",
+   "uf": "SP",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "noticia",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar"
+  },
+  {
    "id": "24fd4c03f9b6",
    "title": "Concurso CDHU SP tem edital com 100 vagas de nível médio e superior; veja cargos",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rVUtYRmFEeE5LT0wtSVpBUmdjOWlDbklhWFREQjdUemJSQXF5Y2JZYkJvVFRpZkRrV0ZidnZXbzZONER4eDZJOXBOYVZJSHI5dTZ6VUNUVEd0VG5JYnBwYnpQU01jdFFWM0VGUTJva0VrTjVwbVRN?oc=5",
@@ -606,24 +823,6 @@
    "cnu": false,
    "fit": "provável",
    "dups": 2
-  },
-  {
-   "id": "6573eccc8098",
-   "title": "Concurso Receita Federal: SAIU EDITAL; iniciais até R$ 24 mil!",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Qd1dQT1VRdDZzWWNYUnRpSHIxYnNHNWk3QWNLZC1udTBiM0Z3V2lyNW16eW9qcGMtUjFlYThpckNfanF5NHVFSTc2NFE0Q3BpS2hlTVpZQUR5b3JJUGhCcmUtclBGUzFzQUJLQjdmM0FPT2vSAXhBVV95cUxOTWUyelVuN084MHE3M0FIZERudW1SRFJheU9LQjdORkpXQmcwdmQyQlhGeklxRlhOS2MyaDJ4Y3kzMXBQZHc0c1lqakNScW00ZS1JRHE2UHhuRzUwa2ZXeVlhREFvaU12RXNUbE9SVDlHeFVwSVE2SWw?oc=5",
-   "source": "Estratégia Concursos",
-   "published": "2026-12-18T06:59:00+00:00",
-   "uf": "BR",
-   "area": "Financeiro",
-   "nivel": "n/d",
-   "status": "noticia",
-   "vagas": null,
-   "salario": 24000.0,
-   "insc_ate": null,
-   "discursiva": null,
-   "redacao": null,
-   "cnu": false,
-   "fit": "provável"
   },
   {
    "id": "9c5f0f6a6d99",
@@ -910,6 +1109,24 @@
    "vagas": null,
    "salario": null,
    "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar"
+  },
+  {
+   "id": "654d75de8f83",
+   "title": "Concurso São Pedro da União MG: inscrições abertas até 28/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUzl0MlhkLVZQRkNuVVNDNzVOZG56VWd0Zlc2ZklsN28zb2dNcjZpMGxBUkdGLTQ2dXBhR1dRQWMtSGliMnlERzd3cUpoc2FtYXRkMTFOY3FXTGFVYmNiUU92akJhSGFkbmdZbWRoYjVQTkpSQVU2MjNZWDI4WHpaa2txOEg3d9IBiwFBVV95cUxNLVhhcVZDMEE5RzNMTFVKd211aGNFVUVNU0xzWDUtcU5VNm42YU9DcWZYQy1LZWVhRXVHMl9qQmNxOUNyWTRZVHJ0WFJUN3IzWENXd3FtUFBzb3dLN193RnVlN2xPYVVLU3VweEdFb1ZJeDVKcmQ1ZzJVcWNtNzRYSFRvbXFKTHFvdElN?oc=5",
+   "source": "Estratégia Concursos",
+   "published": "2026-12-16T22:30:26+00:00",
+   "uf": "MG",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": "2026-12-28",
    "discursiva": null,
    "redacao": null,
    "cnu": false,
@@ -1293,7 +1510,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "verificar",
-   "dups": 2
+   "dups": 3
   },
   {
    "id": "5ba6fab3b21a",
@@ -1431,14 +1648,14 @@
    "area": "Financeiro",
    "nivel": "n/d",
    "status": "noticia",
-   "vagas": null,
+   "vagas": "146",
    "salario": null,
    "insc_ate": null,
    "discursiva": null,
    "redacao": null,
    "cnu": false,
    "fit": "provável",
-   "dups": 4
+   "dups": 5
   },
   {
    "id": "033c72b89fe5",
@@ -1493,7 +1710,25 @@
    "redacao": null,
    "cnu": true,
    "fit": "provável",
-   "dups": 5
+   "dups": 6
+  },
+  {
+   "id": "8b4e71fdd202",
+   "title": "PRF analisa adesão ao CNU 3 ou edital próprio",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pODFyc3N2eTluOE1yd2dwY0RmeWpaMTA5c1NnenI2WktQck9jSjk5Sm4xajFKZ1ZkMHZRVl92dG4tLWszeDNUX1lPSUY3QVRVWW54Z0dDQkxrZFZpMHBUZ09aRDh2dHYtRE9mN2ExcTlhU2s?oc=5",
+   "source": "Monster Concursos",
+   "published": "2026-12-14T19:48:54+00:00",
+   "uf": "BR",
+   "area": "Administrativo",
+   "nivel": "n/d",
+   "status": "noticia",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": true,
+   "fit": "provável"
   },
   {
    "id": "e93f005eed42",
@@ -1661,24 +1896,6 @@
    "dups": 5
   },
   {
-   "id": "1686a3119b4c",
-   "title": "Concursos MG - Concursos abertos em Minas Gerais 2026",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wUnhFZk5BeXFLbWRIdXhxSlFZc2Z2UDAzU2N6MkhZNGExMWhlSGJ3NmtxOVZrdUhhQ25OdlJ3Y2lHQWJpdzJCS3Fpb1FyYjFkQ2dPVGdNcmFpZ09wWnJITTV0bGI1Zw?oc=5",
-   "source": "Ache Concursos",
-   "published": "2026-12-14T13:31:06+00:00",
-   "uf": "MG",
-   "area": "Diversos",
-   "nivel": "n/d",
-   "status": "noticia",
-   "vagas": null,
-   "salario": null,
-   "insc_ate": null,
-   "discursiva": null,
-   "redacao": null,
-   "cnu": false,
-   "fit": "verificar"
-  },
-  {
    "id": "fbb5e507fbc0",
    "title": "Concurso Câmara Taboão da Serra SP: até R$ 10,8 mil; inscreva-se!",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2JEeDZUUUJYMDZvVW9zZHktU0pLenlueE9CV0gzV0l4MFFvbmljRHE1YVUyc0pDUHhLemNrXzhvOUQ0ampSalNwblhqNnI5bTJXOUNUT0dmNUlRSElEWVpvQlk2SWxCdjloeGVKZlQ2WHd2MFhKV1o0UExadDlXMtIBhgFBVV95cUxQR0hFdnk3TTVDbWNUYjhWRy0zMXlzSTlLb2o2LWJiSE9oeFc4VjZ6VmhiTF8wa01USVhnZ3llWFVhZWFoajc3TEliNDV2VWhGeF9KWWdWVDFYU0VBWVZsaER2bjV0RGtBcW1LbjI5M0UyWlhKSjE5S1NoeTN2VTNUSTNfUXAwUQ?oc=5",
@@ -1737,7 +1954,7 @@
    "title": "Inscrições do concurso da Cetesb para 107 vagas encerram nesta segunda-feira (14)",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM240eDktQVNjQ0pLTktxNEstZTE2LURFYTlYc2NQUE83S0dpcG1hbXJuZm01XzFaOUpBTE45NmVPWkFJZENpb3czZVJnQlN0eFVFM1VaZFlVRXhtNGlLTXZCQ2JfdnpJc0YzRUlEam5SVTRMd3ZZWUs0bVlnSFJMMFBYbkhaVHdHRXU0c1ZTM0xvX2xBTHNjRGNtS19rRXNHODAwVlhkcFRpSGxWRWtUQlJWVDlUUmY1c3c?oc=5",
    "source": "agenciasp.sp.gov.br",
-   "published": "2026-12-13T15:02:00+00:00",
+   "published": "2026-12-13T08:00:00+00:00",
    "uf": "SP",
    "area": "Diversos",
    "nivel": "n/d",
@@ -1769,18 +1986,18 @@
    "fit": "verificar"
   },
   {
-   "id": "24588758909e",
-   "title": "Concurso Divinolândia SP: inscrições abertas até 07/01/2027",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51ZWpkMW1XSDJCeU93aGExc0FKcENMQzhISi1USWR3M3AzYnJuZDVhcGdfdFkyUnN0UkxjSGpUS0NOZTYzeW1hcjNUbG9wTFY2QzFnT3pwZkdvZGNrbXBYdzQ5S3JmYjFCazhhUEtxM1ZjSTVBREUyZENDSkJld9IBgwFBVV95cUxQM2RQY2lKQU1EOF85MGJFN1l5ZENBTHlRNzlydTlvdUZqYWE1cDFzVFBwWlhGZTZ4N2c5LWdkWFJUVThRSDloODBIT2ZwRldBamtGZlBHNUhXTDkzc3ZNVEtRdXdEZWpxcU9UMTR6eW8xNlBZNDkwaVhtajA2NWFRWDV3OA?oc=5",
-   "source": "Estratégia Concursos",
-   "published": "2026-12-12T12:38:28+00:00",
-   "uf": "SP",
+   "id": "259896e7c63e",
+   "title": "Concurso Câmara de Serranos (MG): vagas até 4 de janeiro",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzh2VFVrOFhBb0NLcnFEYndLbE52LWE0UjdQVnBveV9XUDZsQUZyVWZQQUVrbEZWTno3MGh3WjB4cmZIWTUwaGZDNTJucWZsRzF1a0FyNzhHd2JMdUtiR3hiRDJzSjRINk9zRHJfMWJ3Zk5OUV9vVEExMDZZR2hyN0ZxeExmNFdDcGRPTEszeXR2Zw?oc=5",
+   "source": "Imprensa 24h",
+   "published": "2026-12-12T15:40:30+00:00",
+   "uf": "MG",
    "area": "Diversos",
    "nivel": "n/d",
    "status": "aberto",
    "vagas": null,
    "salario": null,
-   "insc_ate": "2027-01-07",
+   "insc_ate": "2027-01-04",
    "discursiva": null,
    "redacao": null,
    "cnu": false,
@@ -1823,11 +2040,29 @@
    "fit": "outros"
   },
   {
+   "id": "24588758909e",
+   "title": "Concurso Divinolândia SP: inscrições abertas até 07/01/2027",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51ZWpkMW1XSDJCeU93aGExc0FKcENMQzhISi1USWR3M3AzYnJuZDVhcGdfdFkyUnN0UkxjSGpUS0NOZTYzeW1hcjNUbG9wTFY2QzFnT3pwZkdvZGNrbXBYdzQ5S3JmYjFCazhhUEtxM1ZjSTVBREUyZENDSkJld9IBgwFBVV95cUxQM2RQY2lKQU1EOF85MGJFN1l5ZENBTHlRNzlydTlvdUZqYWE1cDFzVFBwWlhGZTZ4N2c5LWdkWFJUVThRSDloODBIT2ZwRldBamtGZlBHNUhXTDkzc3ZNVEtRdXdEZWpxcU9UMTR6eW8xNlBZNDkwaVhtajA2NWFRWDV3OA?oc=5",
+   "source": "Estratégia Concursos",
+   "published": "2026-12-12T08:00:00+00:00",
+   "uf": "SP",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": "2027-01-07",
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar"
+  },
+  {
    "id": "d3b5086ac114",
    "title": "Concurso Câmara de Taboão da Serra-SP lança edital com 21 vagas imediatas",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNjdSR185NWZQckpzNnpxTkpVMFNYOXc4cjhBbmtDdXZRTENncjZOTzVKeTdlUVdGX3cwM25nRVp6VmpkUmctUTZPN25WczZOWnpuRDhGZzZtUExoNDZIbGE2YXBySEtBRmg0bjVqZDBJSFBaM29JbGQySXM0WFJiZHRUUHdYRVZvOFhTa09FazExTV9PTkdGVHF1UkwtcDZIdlZMM3pFNTgyV0hTclRPeV9hM0g2TmZUak9sdWV1VXZPS2FBc3U1blhReVg?oc=5",
    "source": "Ache Concursos",
-   "published": "2026-12-12T08:52:25+00:00",
+   "published": "2026-12-12T08:00:00+00:00",
    "uf": "SP",
    "area": "Diversos",
    "nivel": "n/d",
@@ -1846,24 +2081,6 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRHdqWGt6ZUdzWmlwMGFid1k3VlBDbTZBVUVLdkVoUGJBY0w4dVpSQ2Rhak8yWXNyNGVlcDZlVU0zR29TOHhKY2dudzlpbnBqTnpwZHhvZE1hSTVGSlliaks2aUJMNE5CT09PZWVwSTl2akRGNEhROG5qS0lTSFg5MXNMLXZNWi1qY2pVcGdpY3lPT2l3WkdVdk5rdFpkbFI1WXBzQXh1WDVTX0FMSHBB?oc=5",
    "source": "Ache Concursos",
    "published": "2026-12-12T08:00:00+00:00",
-   "uf": "SP",
-   "area": "Diversos",
-   "nivel": "n/d",
-   "status": "aberto",
-   "vagas": null,
-   "salario": null,
-   "insc_ate": null,
-   "discursiva": null,
-   "redacao": null,
-   "cnu": false,
-   "fit": "verificar"
-  },
-  {
-   "id": "5e7aa3afe690",
-   "title": "Prefeitura de Capela do Alto-SP abre concurso público; veja edital",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRTZTcDVmaG04R0YzT3BZVFg2OTJoZXR0a0VWNF9rUTViaFJHX2J1RVFmazd6aUcxa3Bja3ZoXzJuUWNXdUlwRE1WVk91VVpxUC03QVh0VlhNcm1lOGpVSW40eFBVZ2ZKWXFvbzVUYXlacUVzY21qWUVVdTVwS0hzWkQ3NjB4WjM0N29MeWJPU0RpdldIQW9yUllsQTFQblYtVThLRjhPaw?oc=5",
-   "source": "Ache Concursos",
-   "published": "2026-12-11T22:41:16+00:00",
    "uf": "SP",
    "area": "Diversos",
    "nivel": "n/d",
@@ -1910,8 +2127,7 @@
    "discursiva": null,
    "redacao": null,
    "cnu": false,
-   "fit": "verificar",
-   "dups": 2
+   "fit": "verificar"
   },
   {
    "id": "2d20c73f965a",
@@ -1930,6 +2146,24 @@
    "redacao": null,
    "cnu": true,
    "fit": "provável"
+  },
+  {
+   "id": "5e7aa3afe690",
+   "title": "Prefeitura de Capela do Alto-SP abre concurso público; veja edital",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRTZTcDVmaG04R0YzT3BZVFg2OTJoZXR0a0VWNF9rUTViaFJHX2J1RVFmazd6aUcxa3Bja3ZoXzJuUWNXdUlwRE1WVk91VVpxUC03QVh0VlhNcm1lOGpVSW40eFBVZ2ZKWXFvbzVUYXlacUVzY21qWUVVdTVwS0hzWkQ3NjB4WjM0N29MeWJPU0RpdldIQW9yUllsQTFQblYtVThLRjhPaw?oc=5",
+   "source": "Ache Concursos",
+   "published": "2026-12-11T08:00:00+00:00",
+   "uf": "SP",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar"
   },
   {
    "id": "9793acdb602d",
@@ -2352,24 +2586,6 @@
    "fit": "outros"
   },
   {
-   "id": "8847b5876c4c",
-   "title": "Concurso Theatro Municipal RJ: edital para 110 vagas deve ser publicado em janeiro",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeFVVeFk5cFJrU1dlZ24wbTFQQ25iRkgxWl9JY2NVX3A0ckhuOGpOT1RabWtxMUxGRGR0Qy1zdFNrRWVEV0djZzV6MzVlalFjNF9tMnRIY3Z5VEF0VHNjS1ZSem5IOW9WZWdwM1d2djVmeF9iaU9fcFBtUWYwLWllT1ZIQnQyR3VidE41TVhHWXlNWE10cGpaOG1WSjBqcFBzVGpybTFfSEg2YUZnZnYwRU5SLVF4Yl8xTWJuT25sRUVCRXV4WEZOakY1aFFqd9IB0wFBVV95cUxOT0k1SFp6X0k0d0syUXNqeEdlc1pEdHpJdHBLQTJjOE5ZZ3dUSjZaVlVKT0NuUVVybU1ldDRKT05xMjh5ZGhGN1U3Rl9leGtWdHcyTkxhSU5wVnVNaEhZbm1aSGYxM3VRdk5XbUJFREtEaUlLR0ZGdnZUNkI3VzFRdTR3MTRZNXpnVEY2U0dRUVFNcVVFZEJ4ak1hLXR4WDIwWlhwZEpYNTRoWlFwVExIV3lZY0dGS3Jaak5oQ0IwWlhvbm1IOVpZcjE1QjNwYjBQNU1R?oc=5",
-   "source": "JC Concursos",
-   "published": "2026-12-09T14:00:18+00:00",
-   "uf": "RJ",
-   "area": "Diversos",
-   "nivel": "n/d",
-   "status": "noticia",
-   "vagas": "110",
-   "salario": null,
-   "insc_ate": null,
-   "discursiva": null,
-   "redacao": null,
-   "cnu": false,
-   "fit": "verificar"
-  },
-  {
    "id": "5c319f693daa",
    "title": "Concurso da Prefeitura de Osasco SP abre inscrição para 107 vagas e 11 cargos",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWs2Y01jekxCVTRybnZTa2VmMEFXblRwN2dhczcwU1RKOGk3TkRfd2tJeEluLUZMY3Z1VG00ejJCNV9MZDlvVjl5R2JHZzdVbEMwQUt6M3RQOFItSFk4b3RVTFpMOE1BbzhiLTNkbVhld3g5SENleWhGQWV3NGp0THNlNG53RlJxeXBPYlhxNXNQRG9WM0duSXpDZDRtUERCbUwwOXVZVExFNUR0a1RuN2psV0ZieERhd3JQT090eWwwdGdwWldYX9IBzgFBVV95cUxPWmNCOUxvNEhPb2NhVDdSenRYRFhFM0xSZVV6WC1tajNQUWhhNTRnaDdnM3pMNkdlTDBLRGdwTmRMaGRKLWkxWmprQlRYbDUtY19xazU4aE9Kci1oQlFCY2owRU9ERzlWQm5OcXZOS18wWWZDemJmdGd2ckRVYU9yOWpxSHd3T0p3cTNfVUNTWlFmaGx3SXdEUDFFc0ZGaHdlanU5aHpWRS1VOGtwZzJ3RFhrRzBtSHNpR2kyQS00TGZVbldlNHpFal96NFZXQQ?oc=5",
@@ -2386,7 +2602,25 @@
    "redacao": null,
    "cnu": false,
    "fit": "verificar",
-   "dups": 20
+   "dups": 23
+  },
+  {
+   "id": "8847b5876c4c",
+   "title": "Concurso Theatro Municipal RJ: edital para 110 vagas deve ser publicado em janeiro",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeFVVeFk5cFJrU1dlZ24wbTFQQ25iRkgxWl9JY2NVX3A0ckhuOGpOT1RabWtxMUxGRGR0Qy1zdFNrRWVEV0djZzV6MzVlalFjNF9tMnRIY3Z5VEF0VHNjS1ZSem5IOW9WZWdwM1d2djVmeF9iaU9fcFBtUWYwLWllT1ZIQnQyR3VidE41TVhHWXlNWE10cGpaOG1WSjBqcFBzVGpybTFfSEg2YUZnZnYwRU5SLVF4Yl8xTWJuT25sRUVCRXV4WEZOakY1aFFqd9IB0wFBVV95cUxOT0k1SFp6X0k0d0syUXNqeEdlc1pEdHpJdHBLQTJjOE5ZZ3dUSjZaVlVKT0NuUVVybU1ldDRKT05xMjh5ZGhGN1U3Rl9leGtWdHcyTkxhSU5wVnVNaEhZbm1aSGYxM3VRdk5XbUJFREtEaUlLR0ZGdnZUNkI3VzFRdTR3MTRZNXpnVEY2U0dRUVFNcVVFZEJ4ak1hLXR4WDIwWlhwZEpYNTRoWlFwVExIV3lZY0dGS3Jaak5oQ0IwWlhvbm1IOVpZcjE1QjNwYjBQNU1R?oc=5",
+   "source": "JC Concursos",
+   "published": "2026-12-09T08:00:00+00:00",
+   "uf": "RJ",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "noticia",
+   "vagas": "110",
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar"
   },
   {
    "id": "f6135f17cb4a",
@@ -2531,7 +2765,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "provável",
-   "dups": 2
+   "dups": 3
   },
   {
    "id": "ca11899d08fa",
@@ -2615,6 +2849,24 @@
    "area": "Diversos",
    "nivel": "n/d",
    "status": "noticia",
+   "vagas": "28",
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar"
+  },
+  {
+   "id": "054e9458ed93",
+   "title": "Concurso IF Sudeste MG: inscrições abertas; 28 vagas",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rUUZ4d1RNWldLTmFYTFp4cEhXRHBBOXVUXzdteGtKRnJoU2lwcUVPdjA4bmFURlNiZHJyUnBpQ1BWS21DT1RKOC1Wd2V4NGlHSlFYaFdjSTc3MXlSbUh2dlRqM21xRkN2V212WExCUGjSAXZBVV95cUxOTFJVYllPTzluVE5KaUh3SmVweWxteU8zUkF0OEdkMGJxcHlpS1JvUEhRZmc2VFBMQ2ttWFp5RWl5THg2RDFPSXZLdHZnMzdGbUphQ1dId25FeXNXcWVvZkw3XzRxTV9GTWd6S3FpYzAwVXd4UDln?oc=5",
+   "source": "Estratégia Concursos",
+   "published": "2026-12-09T08:00:00+00:00",
+   "uf": "MG",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "aberto",
    "vagas": "28",
    "salario": null,
    "insc_ate": null,
@@ -3002,7 +3254,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "provável",
-   "dups": 3
+   "dups": 4
   },
   {
    "id": "f4e2b640c6bc",
@@ -3201,7 +3453,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "outros",
-   "dups": 2
+   "dups": 3
   },
   {
    "id": "d7ede21f99c7",
@@ -3316,7 +3568,7 @@
    "title": "Concursos Rio de Janeiro: Projeto da Lei Geral avança!",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOXp1dy1Gd2F5R2x4LTVqWDJPeFQyZ0dNMlhhSWRSb0lkNmNSU0FJSzc0Sm84dDBkMWZuYWZoUFNhVmU2YlVTdXFWb3dIN2xXWEJycVlXM0tfamlmdGMxOWpDMjl3TEpNRFltNEFIUWI4Q0EweWFyQVNsQW9TQ2tXVlJQUlRTRkx6U0tz?oc=5",
    "source": "Blog Gran Cursos Online",
-   "published": "2026-12-04T10:03:03+00:00",
+   "published": "2026-12-04T08:00:00+00:00",
    "uf": "RJ",
    "area": "Diversos",
    "nivel": "n/d",
@@ -3620,7 +3872,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "verificar",
-   "dups": 5
+   "dups": 6
   },
   {
    "id": "4497bb71dec1",
@@ -3676,6 +3928,24 @@
    "redacao": null,
    "cnu": false,
    "fit": "verificar"
+  },
+  {
+   "id": "90b257f67023",
+   "title": "Concurso Bacen Servidores: Lula veta nível superior para Técnico e mantém exigência de nível médio",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeEdldzBKT012OERra1RiNXNZNXJ1dDJ2UWZrOU1XaUpjQktDaGNiZ0FmNVRUb3hueVBfT25GNEItTzZFdmhEcTVwaXpoZzhOYktCV0YydU1pUmREQzhTWDdnMUtpSTVUTGgzMWhMQldTSmJwN0cySVFXdnJOenAtT2lremlVVC1fNHVtTEpWcFU1UXVIWUxnUEplX09fZE9WNWhyWWV6OGY3OVFSeGRDX0xsUm5GMF85ODU3dFotd1d5SUd0NFA3Mlg0VzZCTlE?oc=5",
+   "source": "Magistrar",
+   "published": "2026-12-03T11:34:14+00:00",
+   "uf": "BR",
+   "area": "Financeiro",
+   "nivel": "Médio e superior",
+   "status": "noticia",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "provável"
   },
   {
    "id": "04f480702152",
@@ -4108,7 +4378,8 @@
    "discursiva": null,
    "redacao": null,
    "cnu": true,
-   "fit": "provável"
+   "fit": "provável",
+   "dups": 2
   },
   {
    "id": "20e96abe3695",
@@ -4258,7 +4529,7 @@
   {
    "id": "88587e9f4069",
    "title": "Concurso Prefeitura Guarulhos SP: novo edital publicado!",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1acEtIekYtdjRmUU11MlYtbFA4dUtNSmRxNXJPeUdOTFlRY1ZvbmdWam1EVXM3NHR6M20xNmxaSGxWT2hLbkJGQ0Y5NUp5T0VXRC11SzAyTkpiR05DUFEyQjFqUHdyWWlIYVNYZkJpZ3kwcDRMbndyX1hn0gGLAUFVX3lxTFA4U3Y5UUZHWnI4NlpORnZLOEVXei0tQ2FhenVuaTRDT0lNb19RZHBDWDMxQlhSTURKNHV1eGVLNUNJWERtTmFERVY5d1FWd08yUW1RTWZDckRaNFQyTi1Bb0ZjRXhPd09EVWVZX0VpY0VlcThIbDBiVDc5ZHZpNGJjalVVck9ucGtvRjg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1acEtIekYtdjRmUU11MlYtbFA4dUtNSmRxNXJPeUdOTFlRY1ZvbmdWam1EVXM3NHR6M20xNmxaSGxWT2hLbkJGQ0Y5NUp5T0VXRC11SzAyTkpiR05DUFEyQjFqUHdyWWlIYVNYZkJpZ3kwcDRMbndyX1hn0gF_QVVfeXFMTm5zajBpd2JvRDFIMnh3MG5GVWxKV3pUNENiQlh5UUFsTlQ0Nmo2dmZaOVRCTVRYRkNlOGZ6dmFTRWFYOFVxb1N1V1dhbGxGTFBZSEVtbWd2RzBNOXk0SkswT2JHMW80U3NrZUpEdnU1VW9pYTZ2QWtSM015MEwyaw?oc=5",
    "source": "Estratégia Concursos",
    "published": "2026-12-02T08:00:00+00:00",
    "uf": "SP",
@@ -4637,6 +4908,24 @@
    "cnu": true,
    "fit": "provável",
    "dups": 2
+  },
+  {
+   "id": "f168fa498553",
+   "title": "PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUy1VbFYxMWRsZzFBNlVsbXJ2WFVNWVdvYzRQZEZJTzVTWjFKNUZpam5rbk4zOU9wSHpRUVFvMFZ6aF9TLWczYk5UQUVPNlllQTJPLVpMdUlrZGJaU1pIdFdLcDFMc0t1MU5sTzA1U3pDZWN0WWdOWnVpcjNJaXVZOVozRDE3cWF3VjAzWHY1QkVQZmxkaG5KTjZaR0MwVlI4N0tFcHZPNHl0eUg5RUc2cA?oc=5",
+   "source": "PCI Concursos",
+   "published": "2026-12-01T08:00:00+00:00",
+   "uf": "SP",
+   "area": "Policial",
+   "nivel": "n/d",
+   "status": "noticia",
+   "vagas": "2.000",
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "outros"
   },
   {
    "id": "4a5879dd0b88",
@@ -5197,7 +5486,8 @@
    "discursiva": null,
    "redacao": null,
    "cnu": false,
-   "fit": "verificar"
+   "fit": "verificar",
+   "dups": 2
   },
   {
    "id": "4b5cf3cac4a0",
@@ -5833,8 +6123,7 @@
    "discursiva": null,
    "redacao": null,
    "cnu": false,
-   "fit": "verificar",
-   "dups": 2
+   "fit": "verificar"
   },
   {
    "id": "a77fa10c9742",
@@ -5962,7 +6251,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "verificar",
-   "dups": 3
+   "dups": 4
   },
   {
    "id": "bd0489a5f391",
@@ -5999,6 +6288,24 @@
    "redacao": null,
    "cnu": false,
    "fit": "provável"
+  },
+  {
+   "id": "7daf534180be",
+   "title": "Concurso PC MG: documento detalha divisão das 3 mil vagas autorizadas",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMExtNHUtTThaY0dQRlREZkQwam4waElVUzN0azB4WjJjaDh2QXVIT3RLQ2stVjd5eUZxVTBfanBmZnRoUkwwd1RkSm5XakxQQ2xkNnRiNWxPZzBMX0RUc0tJd0dKZW9Hb3FUWThCSF9UTm41UkxOdHVIaW5SU29zVE94b2tHNzE0a0hj?oc=5",
+   "source": "Direção Concursos",
+   "published": "2026-11-26T08:00:00+00:00",
+   "uf": "MG",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "previsto",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "outros"
   },
   {
    "id": "ac32b45c1943",
@@ -6778,6 +7085,24 @@
    "fit": "outros"
   },
   {
+   "id": "db1d83ad00f5",
+   "title": "Concurso Bacen: edital para 150 vagas pode sair já nos próximos dias",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM3pWUUlUNTVHQWNjR3E3WDM4VG1VS3RLNzRxOUV4QWg1dG1rdnBYZ1FJb1g5ZW9HT3hVVVNXekQ0dm11cHhRbk9ySFI2VjgtUmtpOU5nYktmT0FKbWhNbVpDNTl2LWJwaW04VWxTZFVJNTNmNHA5d0s0T2M4dk5tMi12MnlsVHJPRXliSmxLUXNib2taWkJIUDlKNGFSZjlGQk5uci1sUGdKMWJKbnpHcmlfTHNrdW5rRFFN0gHAAUFVX3lxTE1rRGtSSFhhNTY3Znhjd0p2SlV3OFo4NTJZckNTWEpzZkoyRTEyUFJrQWhtVTdiMTFNSjRqSHBnZXhBLVV2bnNyZFhoaUR2VzRBUTJJazV4RmZDVzVOVk5oRm5KUEFXX1N2dlZhVVBIZHJMRVpFQTBWbUFqMHp3anRYYnEzVVMyS0p3NGYtdVB2aHRoNXhRME1JT2xsaDJJVVMxN0kyNkxqSFBMVXotRGNsNGdRaGkySzladjlZcVV1LQ?oc=5",
+   "source": "JC Concursos",
+   "published": "2026-11-24T08:00:00+00:00",
+   "uf": "BR",
+   "area": "Financeiro",
+   "nivel": "n/d",
+   "status": "previsto",
+   "vagas": "150",
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "provável"
+  },
+  {
    "id": "8ceabf3195ea",
    "title": "Concurso Agetransp RJ: contrato com a FGV é prorrogado!",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSUTlxUEJQRGpwN05CQWs1Yk1saWZOYXVoenA3TzJHanRzcW8yTTBKcmdCaXVrSmFqdU1MT3NRak9raTJkeFlGenVwU051aDhNcGtkZGxic1dMTkU1T0NtSjc0S1VLM1NLSzZpbUFWQdIBdEFVX3lxTE9xLTN3bzZhd0hCeUNUU1JvcXY3X1hXUFVlVVBOeEk0S2NvbUJKaGFPdFBqVlVkZ2cwTExCOTl5NDlrRlNiQjdZWWVWNGlHWVdDeHRQVW1zMThmS1FKV1I4SFd0c3FrS1V0dkZfdE1SU0tyd19t?oc=5",
@@ -6973,8 +7298,7 @@
    "discursiva": null,
    "redacao": null,
    "cnu": false,
-   "fit": "verificar",
-   "dups": 2
+   "fit": "verificar"
   },
   {
    "id": "77cc72ab3d20",
