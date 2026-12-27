@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-26T15:35:09.182350+00:00",
+ "updated": "2026-12-27T15:56:48.696555+00:00",
  "items": [
   {
    "id": "0912fbaed438",
@@ -93,7 +93,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "provável",
-   "dups": 2
+   "dups": 3
   },
   {
    "id": "2c2c839d7f11",
@@ -191,7 +191,7 @@
    "title": "Concurso Prefeitura Cruzália-SP 2026/2027 é aberto; veja edital",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdXZhMTdLV3lJYlRPU1NxdWYzbGRmRzg0R3ZNRkpzMkg2STVTMXE0RU85eWIwNHdadXVYZUJOU1FjN1RPUjdqYUpibVc5dzc0MllVRTlCVmk3akEyclJUdUR4VUdnQ1ZvLUx2QV9Zc2dtVlZaLXRieWRRSExKQWYyZDF2TmF4N0ZsZDFXaDJyRUNrRG1IdWk5NXVySjZtaks3MDFpbzVLUWd3X1VPQmx5WEdxaHJCdWUtLVNCMklR?oc=5",
    "source": "Ache Concursos",
-   "published": "2026-12-24T11:24:35+00:00",
+   "published": "2026-12-24T11:23:50+00:00",
    "uf": "SP",
    "area": "Diversos",
    "nivel": "n/d",
@@ -220,8 +220,7 @@
    "discursiva": null,
    "redacao": null,
    "cnu": false,
-   "fit": "outros",
-   "dups": 2
+   "fit": "outros"
   },
   {
    "id": "37865e6e8964",
@@ -275,8 +274,7 @@
    "discursiva": null,
    "redacao": null,
    "cnu": false,
-   "fit": "verificar",
-   "dups": 2
+   "fit": "verificar"
   },
   {
    "id": "97ebfe9537eb",
@@ -367,7 +365,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "provável",
-   "dups": 2
+   "dups": 3
   },
   {
    "id": "df9929fd7637",
@@ -423,6 +421,24 @@
    "redacao": null,
    "cnu": false,
    "fit": "verificar"
+  },
+  {
+   "id": "283339d59cc5",
+   "title": "Concurso Bacen: edital para 150 vagas pode sair até a próxima semana",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZGFFZzJ1Y2p5LXZLdEhyT012Skd2RGJTdUVxTGUxTkl2amh5VXpZYWJEZHpjQmMxc2JGbmxEWEc4dE4yRXROM3FqSUlxZkVPdlhTei1uOHl5U1lUNUFZYjVad3hpampsQWFncS1zemJ4bkp4LWpncll1LWVoMzhhb094aXVERDJBRUhlWkl0Rzg2LUFiLWljZ01nd2ZRcVBOLUhibEcyLUV4clZwZFBDWTNvUGJJNDhxX2NR0gHAAUFVX3lxTE1HOEMxRGVyRVczeEJCc3J4VHJhbXNEU1lVWG42Z1prQTdIR0F4d29UMWlJbWpGY1lxS1NfQVNvS0JxNlg1U0ZBYkNZRHNJSFdpSG92ZGpfbXFvQWNMbFctSkZoOUhEX0w4V0xnTDdnTHVUUThsSkRRa3doSlB3bENhVVU1b1lHSTd5Z3ROTE1tRGxhQmNwQ2lqTkdhcU9fUjB2VkpUWHFRYjdnNklsejRnWlNZaU5sTm11VGxpNmI4cw?oc=5",
+   "source": "JC Concursos",
+   "published": "2026-12-23T11:41:53+00:00",
+   "uf": "BR",
+   "area": "Financeiro",
+   "nivel": "n/d",
+   "status": "previsto",
+   "vagas": "150",
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "provável"
   },
   {
    "id": "eae1f409f321",
@@ -626,25 +642,6 @@
    "fit": "verificar"
   },
   {
-   "id": "864ef9894b28",
-   "title": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGJXV0FnWG9BOHZMZVFCbjRSYVBUV3lVWV9ocHVnV0NJTHRMSU10X3BCeWxhWFU5T0FKTGtZNzhLR1dBZGNzNUd1WDNEVFVoM3hSOW9iVjhkWEV0ZUZJODM2UnV3MDNwLTcycFR4OTZvR05sa0FidVNUZDhXZW1IY1diTEJXWUJpNTFfWDV0YkZiRjlKSEMwU18wRDg0Z05nWDBnRmVRZHhqTlU?oc=5",
-   "source": "Página 1 MT",
-   "published": "2026-12-22T14:29:57+00:00",
-   "uf": "BR",
-   "area": "Financeiro",
-   "nivel": "n/d",
-   "status": "aberto",
-   "vagas": "146",
-   "salario": 22900.0,
-   "insc_ate": null,
-   "discursiva": null,
-   "redacao": null,
-   "cnu": false,
-   "fit": "provável",
-   "dups": 14
-  },
-  {
    "id": "b10b52d94cb1",
    "title": "CNU 3: o que estudar para o próximo Concurso Nacional Unificado?",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWN6WjA2N1VvSXlfSXloR1VqY3N6WWNqWkJwUy1fSGpjdHZxY2xEWG9hbFJpelJ6V3FHZ1pSc2stNUoybVR6RVZoOElEZHF2bWZWaHhjMG9DVURsbjdHUFB4dUM4SUNJeU1GcGl1a2o5MGdPSjgtSTZXbC04cUNaSnhkdVd1RlZkc2J1OXVBYkFKa3hNOUM2Rk01YUc1SWF0d184NFo3WEFQTGxEajd1QTFib1Jsdw?oc=5",
@@ -789,6 +786,25 @@
    "fit": "verificar"
   },
   {
+   "id": "78737fad6928",
+   "title": "Receita Federal abre inscrições nesta segunda-feira para 146 vagas com salários de até R$ 22,9 mil",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSjBKTmFCc0tQTUU0c2RORDhyMVFqREtJMHlCZU9xTV9fUnpyazZaZ0FlcE8wMnJhb2c3WlMxY1lXNEY1V1M1OHlvemhiM0ZnRDV0eEQ2d25WWXQyZ2h1U004TllMUWVyNGFzLUllR0JBTXZKYWc5NDRHYnh3WnY5NVE3Vm9GSlRvc0N1c2VyV25SYk5nZ1hnQjU1NlE1bW1HMmo1bmdjSVpyaTNidGJtaVQxXzZHa0hSQXg2SXdKZVhVaW5kWEdhOXRjX1BaQWxYaXE3Yks3aTUtcm1WWUt4NA?oc=5",
+   "source": "Portal São Bento Notícias",
+   "published": "2026-12-21T22:43:01+00:00",
+   "uf": "BR",
+   "area": "Financeiro",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": "146",
+   "salario": 22900.0,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "provável",
+   "dups": 6
+  },
+  {
    "id": "5a5a27ff67bf",
    "title": "UFF - RJ publica edital de processo seletivo para professor com remuneração de R$ 6.157,29",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd3VvWUFkMWtqTTYxSmFJTkdjZEdGTDExcDhLXzFsVGhTd2JRY3F6M2hETTN6elpiYlBRdXZiWVZ2V3MyMmE3SzZfVXZCYzl2ejdZV2JKdHBZNnFMaXNOZkVxcC1XN3dJdnRVYjI3NWdUTDJOaHpPVHpnUU1BZ1VwMGJmTjRqZTdRWFVLNjFVX2VSbTdkckNWTHhEa18wTlRIQUpLd081YnNZTFgzb0NyRHJiR2VtWGpqa2NoRVJ4Yw?oc=5",
@@ -852,14 +868,14 @@
    "area": "Diversos",
    "nivel": "n/d",
    "status": "noticia",
-   "vagas": "46",
+   "vagas": "60",
    "salario": 5300.0,
    "insc_ate": null,
    "discursiva": null,
    "redacao": null,
    "cnu": false,
    "fit": "verificar",
-   "dups": 3
+   "dups": 2
   },
   {
    "id": "3c3df439bdaa",
@@ -871,13 +887,14 @@
    "area": "Financeiro",
    "nivel": "n/d",
    "status": "aberto",
-   "vagas": null,
+   "vagas": "146",
    "salario": null,
    "insc_ate": "2027-02-04",
    "discursiva": null,
    "redacao": null,
    "cnu": false,
-   "fit": "provável"
+   "fit": "provável",
+   "dups": 2
   },
   {
    "id": "e45798fbc34a",
@@ -1078,16 +1095,16 @@
    "fit": "verificar"
   },
   {
-   "id": "cf0df4cfe9a9",
-   "title": "Concurso Sorocaba-SP 2027: Sai edital para Agente de Trânsito e mais 17 cargos",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0R0OGN6aTYtWWlLWXlDbW1qbUFzZFBZNmpJbFdkNHBpU0xsNzZLVUwxMlBwa2NtbkdvZlpRTWhtemc2dzFXMUFES0ZEcUNWRmx3VHhTaVpEX0g1dnJxMmN0YkdVNlVON3ZxUVQ1N3JFTlZMczVOZlNGcFJnbjlEdEthbkpLNzhwUjlYb0pFU2RnaTJ2b1FTakZpTDNjeGRXUmd5bkpFREU1akdJWDRYa0pJRjdoanJK?oc=5",
-   "source": "Ache Concursos",
-   "published": "2026-12-20T00:49:24+00:00",
+   "id": "97c545a29f60",
+   "title": "Concurso Prefeitura de Leme-SP: prova para 29 vagas é hoje (20), em dois turnos; veja local e horários dos portões",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd1o5UlNaTzJqWmdPSVBQbXY0UGZuN2NXZWVHcVhNMDJyQVBnYXlTSlotaDVCVkxwbk4wUkFBSHFJUk1rRUJlUzgyS3JLc1hCUHd5TVFqaGZDZWdxQ3BvSFVoNEVGMU1QaThUZUhGSXplY3lWek1mdGFCMGFoMXhMM0NBRUNzZ24wNEZyMEZnN1U?oc=5",
+   "source": "Imprensa 24h",
+   "published": "2026-12-20T09:26:48+00:00",
    "uf": "SP",
    "area": "Diversos",
    "nivel": "n/d",
-   "status": "aberto",
-   "vagas": null,
+   "status": "noticia",
+   "vagas": "29",
    "salario": null,
    "insc_ate": null,
    "discursiva": null,
@@ -1151,6 +1168,24 @@
    "fit": "verificar"
   },
   {
+   "id": "bf26ee050f56",
+   "title": "São Gonçalo - RJ: concursos da Guarda Municipal têm cronogramas distintos",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZFhlX1FmUmdkc2ZBb2IyOVNqYkhFWF8zMG1QQ3Y0TC1PTTdMYjdqWHVXVVFuX25nVmtCbXVsMXppNDNEMTJvN0x6YjkzazRidjFPLUpmQWtwN1BSQ3d0UUJ0eTdMYUFZaFl5VG5WcFRkWnptV095MVVHNEhoLVNjbHl0ZWNOQktKZ2NNVnZNX3poLUp6Qlk4Vi1nNWl2a3BUQ1lMbi14S0Y1VDJRTHNKSg?oc=5",
+   "source": "PCI Concursos",
+   "published": "2026-12-19T13:27:23+00:00",
+   "uf": "RJ",
+   "area": "Policial",
+   "nivel": "n/d",
+   "status": "noticia",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "outros"
+  },
+  {
    "id": "0b2720d939ff",
    "title": "Concurso Alvinópolis MG: 173 vagas; iniciais de até R$ 17,9 mil",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rMUtZUWhvWk44dU0zUFVsWG1JaGgxMGJBbkl2VV9KNmJlZ0tSV080eWhvR3NPNllVYW1TZEFqYXhFU3J2R0M0dE5BemlJV1RUdlQ2TlNSZEpHeHVfRFhjTUxvLTFMNEZRanZibmJFcHRCWW1TVk1zQm1CbHXSAYIBQVVfeXFMUENJUWU3cm4wMDBhbmE0NmlweUtKWDdHVXNWejc0N3RIQ3VQUUc2ZWsyUWhlcy1CM2RYanR2VVNCTXBiVm8tVnA2alhTQ2R1cGZGcVNwNWNTb1JTVzFCd24xTGV0MVJNZkpEMzRhLUlYT0VkZWFSM043Y2hqVHRKRmN4QQ?oc=5",
@@ -1162,6 +1197,24 @@
    "status": "noticia",
    "vagas": "173",
    "salario": 17900.0,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar"
+  },
+  {
+   "id": "cf0df4cfe9a9",
+   "title": "Concurso Sorocaba-SP 2027: Sai edital para Agente de Trânsito e mais 17 cargos",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0R0OGN6aTYtWWlLWXlDbW1qbUFzZFBZNmpJbFdkNHBpU0xsNzZLVUwxMlBwa2NtbkdvZlpRTWhtemc2dzFXMUFES0ZEcUNWRmx3VHhTaVpEX0g1dnJxMmN0YkdVNlVON3ZxUVQ1N3JFTlZMczVOZlNGcFJnbjlEdEthbkpLNzhwUjlYb0pFU2RnaTJ2b1FTakZpTDNjeGRXUmd5bkpFREU1akdJWDRYa0pJRjdoanJK?oc=5",
+   "source": "Ache Concursos",
+   "published": "2026-12-19T08:00:00+00:00",
+   "uf": "SP",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": null,
+   "salario": null,
    "insc_ate": null,
    "discursiva": null,
    "redacao": null,
@@ -1185,6 +1238,25 @@
    "redacao": null,
    "cnu": false,
    "fit": "outros"
+  },
+  {
+   "id": "c994e97003fb",
+   "title": "Receita Federal abre concurso com salários iniciais de R$ 12 mil; veja edital",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3dxcDFFc2xPSUp6T2tpUmkwdk9lWG9DbEVGTjdjbFQ1ZnprMzNaUUZaRnFxbHNUTVN4Yl85dl9nVTdtVkZkR3N2Zk4xQWU1RWxkZ2lfYUliTDdycVd3Y21KNW4yc0pKbFlBNmJCMS1FdEdFRzNkdWJJQjNsaGYwTWZIOW5la1hKc2RoRG1fS2xUM0ZSWVkwLXltcjQ4S1VhRF82eTdWaVF3cGpzRW9XQkJ2TjZsUnltRHc4aWJkRWdFeHdu?oc=5",
+   "source": "Ric.com.br",
+   "published": "2026-12-18T23:25:09+00:00",
+   "uf": "BR",
+   "area": "Financeiro",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": null,
+   "salario": 12000.0,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "provável",
+   "dups": 3
   },
   {
    "id": "bb5e4982f2e9",
@@ -1239,7 +1311,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "verificar",
-   "dups": 9
+   "dups": 10
   },
   {
    "id": "87c5f8cfc842",
@@ -1259,24 +1331,6 @@
    "cnu": false,
    "fit": "verificar",
    "dups": 2
-  },
-  {
-   "id": "00465de32437",
-   "title": "Concurso Prefeitura de Tatuí-SP 26/27: Sai edital",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMElsblR1V3VvWlJMcjk2YkFpNUFQR1diMTNOOWZYUmd3WlE5bUUyZTM5S0FyUTN4MXJ1VUZuQXJkdjR0bldNM2VKZU9JMEFFVzI2U0xyZUJiMVFPRGlLcVVwT2pnYi1ZV2F6UHVveURpamlqNlFxTE5BVE5VWGgybWUzVENfcXhLM25Jcm5EaEZtQ2ZkZkJzU0xqcEUtYm5INkc3ME5tVlduTzA?oc=5",
-   "source": "Ache Concursos",
-   "published": "2026-12-18T20:30:00+00:00",
-   "uf": "SP",
-   "area": "Diversos",
-   "nivel": "n/d",
-   "status": "aberto",
-   "vagas": null,
-   "salario": null,
-   "insc_ate": null,
-   "discursiva": null,
-   "redacao": null,
-   "cnu": false,
-   "fit": "verificar"
   },
   {
    "id": "72e0e023fe00",
@@ -1313,7 +1367,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "verificar",
-   "dups": 6
+   "dups": 7
   },
   {
    "id": "83b7aa97cc5c",
@@ -1334,23 +1388,23 @@
    "fit": "verificar"
   },
   {
-   "id": "d649d3e11873",
-   "title": "Edital concurso CDHU SP publicado: 100 vagas; até R$ 16,3 mil",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnJ2b0FGR2VhU242YkRTYWJheHhGT1BXWjJoZGxsbk45UmdnN05vSjVLX01EUVdhTTAwR3hhcUkxYWt0bDh6UTVwTC14Y0FlM29LMzlfeTN6LXpuekZIeklpNmh3eHlxQVlmbnd1MmxuMzRVeXpqN1RpNVowU1psSmJORlQ?oc=5",
-   "source": "Direção Concursos",
-   "published": "2026-12-18T15:49:00+00:00",
-   "uf": "SP",
-   "area": "Diversos",
+   "id": "4b0338add0c8",
+   "title": "Concurso Receita Federal: edital abre 146 vagas",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOanFiR0dfSEdFSWRXQWlWM3RTalFpY0pBbWRkTUZMYkVLaS1saEpqVUxxWmdMaUZZUDNIejAyUWQ3Q2dxbHE5N2thMGJ1WXNETmtrMEtfTGpXYTNBYnUyd2JRWFB2YW5jbzN4TnZ6bHVpaFNDcmZvSTBHSGtid2dSS0lrVWlMQ0M4SkhiS3ZmbmVHVmIxYlUyV2xB?oc=5",
+   "source": "Itapecuru Notícias",
+   "published": "2026-12-18T17:08:38+00:00",
+   "uf": "BR",
+   "area": "Financeiro",
    "nivel": "n/d",
-   "status": "noticia",
-   "vagas": "100",
-   "salario": 16300.0,
+   "status": "aberto",
+   "vagas": "146",
+   "salario": 24113.0,
    "insc_ate": null,
    "discursiva": null,
    "redacao": null,
    "cnu": false,
-   "fit": "verificar",
-   "dups": 3
+   "fit": "provável",
+   "dups": 8
   },
   {
    "id": "1f5ad36c4bcf",
@@ -1500,24 +1554,6 @@
    "fit": "provável"
   },
   {
-   "id": "09c1a93fefaf",
-   "title": "Concurso Receita Federal tem edital publicado: 146 vagas. Até R$24.113!",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLUMyUGhxa084S0J1anVIX1NQUUFzaWtxV1JBX0tvMldKUWNFTS01V0dETFM1WG5Zd1l0N1ZHSDFRdXNSNUVDZldYNHZlNmFvd0pHVkxmTWhqR3d4Ti1lYVoxNTcyT1FIQkRLVG9JTXlMd1F3Znh3bnNKRHhfQjBiWlFITTFGeWRXOWRiOWRyX2Y?oc=5",
-   "source": "Central de Concursos",
-   "published": "2026-12-18T10:36:00+00:00",
-   "uf": "BR",
-   "area": "Financeiro",
-   "nivel": "n/d",
-   "status": "aberto",
-   "vagas": "146",
-   "salario": 24113.0,
-   "insc_ate": null,
-   "discursiva": null,
-   "redacao": null,
-   "cnu": false,
-   "fit": "provável"
-  },
-  {
    "id": "81be0b4c52a6",
    "title": "Concurso Quadra SP: histórico dos últimos concursos",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0MW1hU3RYanEwNDN3TGk3LVZVazRLcVItbkhmZ0FZOEY0eFhOcjBXV292ay04TnV1UXhDZVNSLUIzaWt2RU5LMkJZU0hCNVRveWxLSERCV0lmSzh1X0t5SWhkd2c5LV92TllzYU42OFE2M3VpOWfSAXtBVV95cUxOQjhocUtNNDQybEI0M19pN2ZzMnJ5WThxY3A0QTZZRm42R1ltRWlRUEVWVTRPTmhZbGNranZxRlZMYUNGTndReXJRWGNYZUZEbG81aTQ4ZXBOXzlpWnpjVEhETlR2d3UwV21oVEdxYlhkT3Jqa0h0ZTQtNkU?oc=5",
@@ -1608,11 +1644,48 @@
    "fit": "verificar"
   },
   {
+   "id": "00465de32437",
+   "title": "Concurso Prefeitura de Tatuí-SP 26/27: Sai edital",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMElsblR1V3VvWlJMcjk2YkFpNUFQR1diMTNOOWZYUmd3WlE5bUUyZTM5S0FyUTN4MXJ1VUZuQXJkdjR0bldNM2VKZU9JMEFFVzI2U0xyZUJiMVFPRGlLcVVwT2pnYi1ZV2F6UHVveURpamlqNlFxTE5BVE5VWGgybWUzVENfcXhLM25Jcm5EaEZtQ2ZkZkJzU0xqcEUtYm5INkc3ME5tVlduTzA?oc=5",
+   "source": "Ache Concursos",
+   "published": "2026-12-18T08:00:00+00:00",
+   "uf": "SP",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar"
+  },
+  {
+   "id": "d649d3e11873",
+   "title": "Edital concurso CDHU SP publicado: 100 vagas; até R$ 16,3 mil",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnJ2b0FGR2VhU242YkRTYWJheHhGT1BXWjJoZGxsbk45UmdnN05vSjVLX01EUVdhTTAwR3hhcUkxYWt0bDh6UTVwTC14Y0FlM29LMzlfeTN6LXpuekZIeklpNmh3eHlxQVlmbnd1MmxuMzRVeXpqN1RpNVowU1psSmJORlQ?oc=5",
+   "source": "Direção Concursos",
+   "published": "2026-12-18T08:00:00+00:00",
+   "uf": "SP",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "noticia",
+   "vagas": "100",
+   "salario": 16300.0,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar",
+   "dups": 3
+  },
+  {
    "id": "ac3452659ad0",
    "title": "Concurso CRP 5 (RJ): provas no dia 28 de fevereiro!",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUdXFjQ0hacl83bFlwZXFJR3VuNFRwSGdkbnR0ckVXVUhzcEJ5LXVRMFQwQWY2VFJPUjB2YUhxZFJoLU1ob2tYcVIxX3prSkxqbmdvWkVsamlsNXpGUFR0SVdiRnlhUkXSAWxBVV95cUxNcTdlb3RzejRQVl93UmNrNjFZWGd0RU9tLUw2Z045cXNoeUM4S0laeFBPcjR0S2N2NmJjOWc0Q2pGQU5TbFRsYjZKZ3RteGRnVHhUTTg3bWw4SGJFYTR0MW1oRGVYVzFlN19NS1Y?oc=5",
    "source": "Estratégia Concursos",
-   "published": "2026-12-18T08:58:00+00:00",
+   "published": "2026-12-18T08:00:00+00:00",
    "uf": "RJ",
    "area": "Diversos",
    "nivel": "n/d",
@@ -1683,7 +1756,7 @@
   {
    "id": "9e30b32635cd",
    "title": "Concursos SP: seleções previstas, autorizadas ou com banca!",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzZ1k2S3lpZ09oOW54ZzRxczAzdjhBX1g4cUtjLTJndXJUWHM4aGFqS3NtaHVORnJFcUowOWJKd2dJNGp0bXVHMHFBOVNhZHlxeFJjZWk4WlJqaktWOTNPbnhKSdIBaEFVX3lxTE56bWxySlc5QmsySFhKWHV2dEM5TlZOLTFwWHBNM0U5TGxvMGxtQkZPa3hHc29MZ3VhT1lkc1M5TC05S2NoLUtVUW9seFlRbXd0MFUtYnFZcG1la1E0X2xmdWpiQmhPRnkw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzZ1k2S3lpZ09oOW54ZzRxczAzdjhBX1g4cUtjLTJndXJUWHM4aGFqS3NtaHVORnJFcUowOWJKd2dJNGp0bXVHMHFBOVNhZHlxeFJjZWk4WlJqaktWOTNPbnhKSQ?oc=5",
    "source": "Estratégia Concursos",
    "published": "2026-12-18T08:00:00+00:00",
    "uf": "SP",
@@ -1770,7 +1843,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "verificar",
-   "dups": 2
+   "dups": 3
   },
   {
    "id": "4724241bad3b",
@@ -2000,13 +2073,13 @@
    "nivel": "n/d",
    "status": "noticia",
    "vagas": null,
-   "salario": 11300.0,
+   "salario": null,
    "insc_ate": null,
    "discursiva": null,
    "redacao": null,
    "cnu": false,
    "fit": "provável",
-   "dups": 4
+   "dups": 2
   },
   {
    "id": "6c54543586a9",
@@ -2288,21 +2361,20 @@
    "area": "Educação",
    "nivel": "n/d",
    "status": "aberto",
-   "vagas": "98",
+   "vagas": null,
    "salario": null,
    "insc_ate": null,
    "discursiva": null,
    "redacao": null,
    "cnu": false,
-   "fit": "outros",
-   "dups": 3
+   "fit": "outros"
   },
   {
    "id": "1abaaf7df85b",
    "title": "Concurso Lagoa Santa MG: 79 vagas; inscreva-se",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tQ3BBRnFUNlN6Q1AzNUF0S1BPaHVZMmRtUldQWnc0UEVrT1I3Vkd3M3I3UHZqRElyQWdldDZVQ2h6b01XMGNhN3FMcGRXOWxBUEtoeFJTZ3VoUy1mTXVhLXFwdEhiZnZRb2E4U1F6YVJIWE81d1pFUmhCeEXSAYIBQVVfeXFMUGl0TmZ5a0lTcVpQYl9tZWdUU2NIbVB1THk5Z0x1eGpLOFRaUGh0eXVJNVpUWjFlMVdVY1BCNHA0MHNsSE43cWR0M09EdnNoQng5Qm42N1Y0UTdLZnc0dGQwOEtHNy1PUzNxektkbEdoVnVsMkRTbi15NHNiY3Y5NHNaUQ?oc=5",
    "source": "Estratégia Concursos",
-   "published": "2026-12-16T07:46:00+00:00",
+   "published": "2026-12-16T08:00:00+00:00",
    "uf": "MG",
    "area": "Diversos",
    "nivel": "n/d",
@@ -2332,25 +2404,6 @@
    "redacao": null,
    "cnu": false,
    "fit": "verificar"
-  },
-  {
-   "id": "36b797d7bc95",
-   "title": "Sai edital do concurso Câmara de Itaperuna RJ; até R$6 mil",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GVWttOW5QLUw2MHk0aGxoMm1ncDQ3bkJ3eGxkWnJZTk5OY3hxRW5tUlVIanlJSzd6RUQxa3hQV3VJZkJteDhSVGZGOFFyemVtTmRMWk1RdUQ4QUlDdzFVUGFrQURZZkpkZjBSRnZKakozOWthOU5kRUhPR083cG8?oc=5",
-   "source": "Qconcursos Folha Dirigida",
-   "published": "2026-12-15T15:54:41+00:00",
-   "uf": "RJ",
-   "area": "Diversos",
-   "nivel": "n/d",
-   "status": "aberto",
-   "vagas": null,
-   "salario": 6000.0,
-   "insc_ate": null,
-   "discursiva": null,
-   "redacao": null,
-   "cnu": false,
-   "fit": "verificar",
-   "dups": 8
   },
   {
    "id": "5ba6fab3b21a",
@@ -2387,6 +2440,25 @@
    "redacao": null,
    "cnu": false,
    "fit": "verificar"
+  },
+  {
+   "id": "36b797d7bc95",
+   "title": "Sai edital do concurso Câmara de Itaperuna RJ; até R$6 mil",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GVWttOW5QLUw2MHk0aGxoMm1ncDQ3bkJ3eGxkWnJZTk5OY3hxRW5tUlVIanlJSzd6RUQxa3hQV3VJZkJteDhSVGZGOFFyemVtTmRMWk1RdUQ4QUlDdzFVUGFrQURZZkpkZjBSRnZKakozOWthOU5kRUhPR083cG8?oc=5",
+   "source": "Qconcursos Folha Dirigida",
+   "published": "2026-12-15T08:00:00+00:00",
+   "uf": "RJ",
+   "area": "Diversos",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": null,
+   "salario": 6000.0,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "verificar",
+   "dups": 2
   },
   {
    "id": "1ba9c3564731",
@@ -2585,25 +2657,6 @@
    "redacao": null,
    "cnu": false,
    "fit": "verificar"
-  },
-  {
-   "id": "f0acfb8402d5",
-   "title": "Concurso Receita Federal: EDITAL em dezembro!",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Qd1dQT1VRdDZzWWNYUnRpSHIxYnNHNWk3QWNLZC1udTBiM0Z3V2lyNW16eW9qcGMtUjFlYThpckNfanF5NHVFSTc2NFE0Q3BpS2hlTVpZQUR5b3JJUGhCcmUtclBGUzFzQUJLQjdmM0FPT2vSAXhBVV95cUxOTWUyelVuN084MHE3M0FIZERudW1SRFJheU9LQjdORkpXQmcwdmQyQlhGeklxRlhOS2MyaDJ4Y3kzMXBQZHc0c1lqakNScW00ZS1JRHE2UHhuRzUwa2ZXeVlhREFvaU12RXNUbE9SVDlHeFVwSVE2SWw?oc=5",
-   "source": "Estratégia Concursos",
-   "published": "2026-12-15T04:42:00+00:00",
-   "uf": "BR",
-   "area": "Financeiro",
-   "nivel": "n/d",
-   "status": "noticia",
-   "vagas": "146",
-   "salario": null,
-   "insc_ate": null,
-   "discursiva": null,
-   "redacao": null,
-   "cnu": false,
-   "fit": "provável",
-   "dups": 8
   },
   {
    "id": "8b4e71fdd202",
@@ -3163,8 +3216,7 @@
    "discursiva": null,
    "redacao": null,
    "cnu": false,
-   "fit": "verificar",
-   "dups": 2
+   "fit": "verificar"
   },
   {
    "id": "9bca8b7d1aa5",
@@ -3328,7 +3380,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "verificar",
-   "dups": 4
+   "dups": 5
   },
   {
    "id": "1165408a6f87",
@@ -3602,7 +3654,8 @@
    "discursiva": null,
    "redacao": null,
    "cnu": false,
-   "fit": "verificar"
+   "fit": "verificar",
+   "dups": 2
   },
   {
    "id": "7929dfa564f0",
@@ -3693,7 +3746,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "provável",
-   "dups": 8
+   "dups": 9
   },
   {
    "id": "ca11899d08fa",
@@ -3716,7 +3769,7 @@
   {
    "id": "ca90be6a522e",
    "title": "Concurso INEA RJ 2027: edital iminente com 150 vagas!",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91WFFyS0VxTTgweEY5bVJQdGU2V3JKQ2FEdktxcEVnT29PZ3ZoQUNGaGVjMzEtZWJBQ2xyUlhVTmlhX1JTVENmcWJDVmZnSWl0VWlJRWtlYW1tMzk1cVZVWHp2ZjFkWXh30gFuQVVfeXFMUF9rSzRJZnFIWk81MTE2TnZ2ZG9HbjAtZDNRQy1OTmVHaFJGaEM4ck9keE5sUUx3VW9zSGFYZGJzci1BazlvSm00ZHdrdVBFSEtiQUdWQUJqSzBSZmpoa01hcTdxeEFidEIzVUFqWHc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91WFFyS0VxTTgweEY5bVJQdGU2V3JKQ2FEdktxcEVnT29PZ3ZoQUNGaGVjMzEtZWJBQ2xyUlhVTmlhX1JTVENmcWJDVmZnSWl0VWlJRWtlYW1tMzk1cVZVWHp2ZjFkWXh3?oc=5",
    "source": "Estratégia Concursos",
    "published": "2026-12-09T08:00:00+00:00",
    "uf": "RJ",
@@ -3748,25 +3801,6 @@
    "redacao": null,
    "cnu": false,
    "fit": "provável"
-  },
-  {
-   "id": "6d8b037924c3",
-   "title": "Receita Federal formaliza contratação da FGV para concurso de 146 vagas",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ3hmZDBmYjNkeTFDMmllNVB2ck9YZmVNQXVocmpDYmNuV0VhVHJCRW44SVZOTTFCTERFMThpVld1ckRGOF8xU09rdnJPdWMxX2J6dzNaamRMS2JseENLbXdGNm8wcjNEYzhwdG01a041Mlc3WkhBaFpKcWFhX0o0ZTg0M1c4ejlNUVZ6R0x4RjdTRUVtX3dNNjFTWXB0N1l6a2dSQkRZSzhUV1JmM0FV?oc=5",
-   "source": "TV Sim Brasil",
-   "published": "2026-12-09T08:00:00+00:00",
-   "uf": "BR",
-   "area": "Financeiro",
-   "nivel": "n/d",
-   "status": "noticia",
-   "vagas": "146",
-   "salario": null,
-   "insc_ate": null,
-   "discursiva": null,
-   "redacao": null,
-   "cnu": false,
-   "fit": "provável",
-   "dups": 2
   },
   {
    "id": "c219776d3d68",
@@ -4236,7 +4270,7 @@
    "redacao": null,
    "cnu": false,
    "fit": "provável",
-   "dups": 8
+   "dups": 9
   },
   {
    "id": "f4e2b640c6bc",
@@ -4848,13 +4882,12 @@
    "nivel": "Médio e superior",
    "status": "aberto",
    "vagas": null,
-   "salario": 3170.03,
+   "salario": null,
    "insc_ate": null,
    "discursiva": null,
    "redacao": null,
    "cnu": false,
-   "fit": "verificar",
-   "dups": 3
+   "fit": "verificar"
   },
   {
    "id": "34ea747a08be",
@@ -4982,7 +5015,8 @@
    "discursiva": null,
    "redacao": null,
    "cnu": false,
-   "fit": "provável"
+   "fit": "provável",
+   "dups": 2
   },
   {
    "id": "04f480702152",
@@ -5754,14 +5788,13 @@
    "area": "Administrativo",
    "nivel": "n/d",
    "status": "encerrado",
-   "vagas": "60",
+   "vagas": null,
    "salario": null,
    "insc_ate": null,
    "discursiva": null,
    "redacao": null,
    "cnu": false,
-   "fit": "verificar",
-   "dups": 2
+   "fit": "verificar"
   },
   {
    "id": "84156d99afdb",
@@ -6013,8 +6046,7 @@
    "discursiva": null,
    "redacao": null,
    "cnu": true,
-   "fit": "provável",
-   "dups": 2
+   "fit": "provável"
   },
   {
    "id": "f168fa498553",
@@ -6394,6 +6426,24 @@
    "redacao": null,
    "cnu": true,
    "fit": "provável"
+  },
+  {
+   "id": "506feccb843e",
+   "title": "UERJ - RJ abre processo seletivo para professor substituto em Ciências Exatas e Engenharia",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObFp1eXRaYmhaUnpLa3otd2xMT2dobjVRc2RHMkFBSWstQnlZakR2QjhaTU9sQXNiRkoyT0NueW5TNXdveWJJLVc5bDNMQ3p2TDhsWEl1eHBDWms2SzBFSV9PcXRCalBQeDNnRmZuaERtUjBHLUo3OWFoXzNMdFdLVlE1TnlyZmszcHF0ODdGeW95MnU2OVFNdXRqaXJCZjM1aTBEY0l6aHNHNnRVN0p0SzRvZjJOUTRDLWN3aHZvMjI0YzZjZ0thYQ?oc=5",
+   "source": "PCI Concursos",
+   "published": "2026-11-30T08:00:00+00:00",
+   "uf": "RJ",
+   "area": "Educação",
+   "nivel": "n/d",
+   "status": "aberto",
+   "vagas": null,
+   "salario": null,
+   "insc_ate": null,
+   "discursiva": null,
+   "redacao": null,
+   "cnu": false,
+   "fit": "outros"
   },
   {
    "id": "055d1acdfb79",
